@@ -1,0 +1,12 @@
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\bin\Debug\net8.0\BaseApplication.SharedLibrary.deps.json
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\bin\Debug\net8.0\BaseApplication.SharedLibrary.dll
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\bin\Debug\net8.0\BaseApplication.SharedLibrary.pdb
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\BaseApplication.SharedLibrary.csproj.AssemblyReference.cache
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\BaseApplication.SharedLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\BaseApplication.SharedLibrary.AssemblyInfoInputs.cache
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\BaseApplication.SharedLibrary.AssemblyInfo.cs
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\BaseApplication.SharedLibrary.csproj.CoreCompileInputs.cache
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\BaseApplication.SharedLibrary.dll
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\refint\BaseApplication.SharedLibrary.dll
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\BaseApplication.SharedLibrary.pdb
+D:\Charlie\Projects\Source\BaseApplication\BaseApplication.SharedLibrary\BaseApplication.SharedLibrary\obj\Debug\net8.0\ref\BaseApplication.SharedLibrary.dll
